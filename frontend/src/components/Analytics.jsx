@@ -255,48 +255,48 @@ const Analytics = () => {
   };
 
   return (
-    <section id=\"analytics\" className=\"section-padding\">
-      <div className=\"container-custom\">
-        <div className=\"section-header\">
-          <span className=\"section-label\">Data Insights</span>
-          <h2 className=\"section-title\">Customer Churn Analytics</h2>
-          <p className=\"section-description\">
+    <section id="analytics" className="section-padding">
+      <div className="container-custom">
+        <div className="section-header">
+          <span className="section-label">Data Insights</span>
+          <h2 className="section-title">Customer Churn Analytics</h2>
+          <p className="section-description">
             Interactive dashboard showcasing predictive analytics and risk segmentation
           </p>
         </div>
 
         {/* Filters */}
-        <div className=\"analytics-filters\">
-          <div className=\"filter-group\">
+        <div className="analytics-filters">
+          <div className="filter-group">
             <Filter size={18} />
             <label>Segment:</label>
             <select
               value={selectedSegment}
               onChange={(e) => setSelectedSegment(e.target.value)}
-              className=\"filter-select\"
+              className="filter-select"
             >
-              <option value=\"all\">All Segments</option>
-              <option value=\"Enterprise\">Enterprise</option>
-              <option value=\"SMB\">SMB</option>
-              <option value=\"Startup\">Startup</option>
+              <option value="all">All Segments</option>
+              <option value="Enterprise">Enterprise</option>
+              <option value="SMB">SMB</option>
+              <option value="Startup">Startup</option>
             </select>
           </div>
-          <div className=\"filter-group\">
+          <div className="filter-group">
             <label>Timeframe:</label>
             <select
               value={selectedTimeframe}
               onChange={(e) => setSelectedTimeframe(e.target.value)}
-              className=\"filter-select\"
+              className="filter-select"
             >
-              <option value=\"3m\">Last 3 Months</option>
-              <option value=\"6m\">Last 6 Months</option>
-              <option value=\"12m\">Last 12 Months</option>
+              <option value="3m">Last 3 Months</option>
+              <option value="6m">Last 6 Months</option>
+              <option value="12m">Last 12 Months</option>
             </select>
           </div>
         </div>
 
         {/* Key Metrics */}
-        <div className=\"metrics-dashboard\">
+        <div className="metrics-dashboard">
           <div className=\"metric-card-large\">
             <div className=\"metric-icon metric-icon-blue\">
               <Users size={24} />
