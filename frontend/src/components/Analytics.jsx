@@ -357,10 +357,10 @@ const Analytics = () => {
 
         {/* Supporting Charts - Chart.js */}
         <div className="charts-grid">
-          <div className=\"chart-container\">
-            <div className=\"chart-header\">
-              <h3 className=\"chart-title\">Churn Rate Trend</h3>
-              <p className=\"chart-subtitle\">Monthly churn rate vs target over 12 months</p>
+          <div className="chart-container">
+            <div className="chart-header">
+              <h3 className="chart-title">Churn Rate Trend</h3>
+              <p className="chart-subtitle">Monthly churn rate vs target over 12 months</p>
             </div>
             <Line
               data={churnTrendData}
@@ -384,10 +384,10 @@ const Analytics = () => {
             />
           </div>
 
-          <div className=\"chart-container\">
-            <div className=\"chart-header\">
-              <h3 className=\"chart-title\">Revenue at Risk by Segment</h3>
-              <p className=\"chart-subtitle\">Breakdown of at-risk revenue by customer segment</p>
+          <div className="chart-container">
+            <div className="chart-header">
+              <h3 className="chart-title">Revenue at Risk by Segment</h3>
+              <p className="chart-subtitle">Breakdown of at-risk revenue by customer segment</p>
             </div>
             <Bar
               data={revenueRiskData}
@@ -408,10 +408,10 @@ const Analytics = () => {
             />
           </div>
 
-          <div className=\"chart-container\">
-            <div className=\"chart-header\">
-              <h3 className=\"chart-title\">Customer Health Distribution</h3>
-              <p className=\"chart-subtitle\">Overall health score distribution across customer base</p>
+          <div className="chart-container">
+            <div className="chart-header">
+              <h3 className="chart-title">Customer Health Distribution</h3>
+              <p className="chart-subtitle">Overall health score distribution across customer base</p>
             </div>
             <Doughnut
               data={healthDistributionData}
@@ -427,8 +427,8 @@ const Analytics = () => {
           </div>
         </div>
 
-        <div className=\"analytics-footer\">
-          <p className=\"analytics-note\">
+        <div className="analytics-footer">
+          <p className="analytics-note">
             <strong>Note:</strong> This interactive dashboard demonstrates advanced data visualization
             techniques using D3.js and Chart.js. The scatter plot supports hover interactions,
             real-time filtering, and dynamic updates based on segment selection.
