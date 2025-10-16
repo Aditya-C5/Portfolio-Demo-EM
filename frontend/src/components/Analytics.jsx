@@ -297,66 +297,66 @@ const Analytics = () => {
 
         {/* Key Metrics */}
         <div className="metrics-dashboard">
-          <div className=\"metric-card-large\">
-            <div className=\"metric-icon metric-icon-blue\">
+          <div className="metric-card-large">
+            <div className="metric-icon metric-icon-blue">
               <Users size={24} />
             </div>
-            <div className=\"metric-content\">
-              <div className=\"metric-label\">Total Customers</div>
-              <div className=\"metric-value\">{totalCustomers.toLocaleString()}</div>
-              <div className=\"metric-change positive\">+12% from last month</div>
+            <div className="metric-content">
+              <div className="metric-label">Total Customers</div>
+              <div className="metric-value">{totalCustomers.toLocaleString()}</div>
+              <div className="metric-change positive">+12% from last month</div>
             </div>
           </div>
 
-          <div className=\"metric-card-large\">
-            <div className=\"metric-icon metric-icon-red\">
+          <div className="metric-card-large">
+            <div className="metric-icon metric-icon-red">
               <TrendingUp size={24} />
             </div>
-            <div className=\"metric-content\">
-              <div className=\"metric-label\">Churn Rate</div>
-              <div className=\"metric-value\">{churnRate}%</div>
-              <div className=\"metric-change negative\">-2.1% improvement</div>
+            <div className="metric-content">
+              <div className="metric-label">Churn Rate</div>
+              <div className="metric-value">{churnRate}%</div>
+              <div className="metric-change negative">-2.1% improvement</div>
             </div>
           </div>
 
-          <div className=\"metric-card-large\">
-            <div className=\"metric-icon metric-icon-yellow\">
+          <div className="metric-card-large">
+            <div className="metric-icon metric-icon-yellow">
               <DollarSign size={24} />
             </div>
-            <div className=\"metric-content\">
-              <div className=\"metric-label\">Revenue at Risk</div>
-              <div className=\"metric-value\">${(revenueAtRisk / 1000).toFixed(1)}K</div>
-              <div className=\"metric-change neutral\">Monthly projection</div>
+            <div className="metric-content">
+              <div className="metric-label">Revenue at Risk</div>
+              <div className="metric-value">${(revenueAtRisk / 1000).toFixed(1)}K</div>
+              <div className="metric-change neutral">Monthly projection</div>
             </div>
           </div>
 
-          <div className=\"metric-card-large\">
-            <div className=\"metric-icon metric-icon-orange\">
+          <div className="metric-card-large">
+            <div className="metric-icon metric-icon-orange">
               <AlertTriangle size={24} />
             </div>
-            <div className=\"metric-content\">
-              <div className=\"metric-label\">High Risk Customers</div>
-              <div className=\"metric-value\">{highRiskCustomers}</div>
-              <div className=\"metric-change neutral\">Require attention</div>
+            <div className="metric-content">
+              <div className="metric-label">High Risk Customers</div>
+              <div className="metric-value">{highRiskCustomers}</div>
+              <div className="metric-change neutral">Require attention</div>
             </div>
           </div>
         </div>
 
         {/* Main Scatter Plot - D3.js */}
-        <div className=\"chart-container-main\">
-          <div className=\"chart-header\">
-            <h3 className=\"chart-title\">Customer Risk Segmentation</h3>
-            <p className=\"chart-subtitle\">
+        <div className="chart-container-main">
+          <div className="chart-header">
+            <h3 className="chart-title">Customer Risk Segmentation</h3>
+            <p className="chart-subtitle">
               Interactive scatter plot showing customer engagement vs revenue (bubble size = tenure)
             </p>
           </div>
-          <div ref={scatterRef} className=\"scatter-plot-container\">
+          <div ref={scatterRef} className="scatter-plot-container">
             <svg ref={svgRef}></svg>
           </div>
         </div>
 
         {/* Supporting Charts - Chart.js */}
-        <div className=\"charts-grid\">
+        <div className="charts-grid">
           <div className=\"chart-container\">
             <div className=\"chart-header\">
               <h3 className=\"chart-title\">Churn Rate Trend</h3>
